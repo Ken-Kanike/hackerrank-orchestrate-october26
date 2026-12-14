@@ -15,7 +15,13 @@ dist/
 build/
 .render-buildpacks.json
 
-# Traces
+# Traces & local logs / notes
 agent-trace/
 agent-trace.zip
 qna.md
+log.txt
+limitations.md
+next_phase.md
+guide_info.txt
+hacker_rank_web_notice.txt
+research_and_plan.md
